@@ -1,0 +1,46 @@
+:root {
+  --bg: #f4f6f8;      /* BACKGROUND: whole page and input boxes */
+  --card: #ffffff;    /* BACKGROUND: header, form, resume, outline buttons */
+  --line: #d7dde4;    /* BORDER: boxes, inputs, outline buttons, dividers */
+  --accent: #1f5fd1;  /* BACKGROUND: main buttons */
+   --accentHover: #387df4;
+  --soft: #e6edfb;    /* BACKGROUND: skill chips */
+
+  --ink: #17202a;           /* TEXT: main text, headings, form labels */
+  --muted: #55606d;         /* TEXT: contact line, placeholders */
+  --title-text: #1f5fd1;    /* TEXT: resume section titles */
+  --button-text: #ffffff;   /* TEXT: main buttons */
+  --chip-text: #17202a;     /* TEXT: skill chips */
+}
+
+[data-theme="dark"] {
+  --bg: #0f141a;
+  --card: #18202a;
+  --line: #2d3947;
+  --accent: #8ab4ff;
+  --soft: #24344d;
+
+  --ink: #eef2f6;
+  --muted: #a7b3c0;
+  --title-text: #8ab4ff;
+  --button-text: #0b1626;
+  --chip-text: #eef2f6;
+}
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg);
+    color: var(--ink);
+}
+
+#root{
+  width: 100%;
+  height: 100%;
+}
